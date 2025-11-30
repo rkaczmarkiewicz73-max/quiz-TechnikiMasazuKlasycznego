@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz: Techniki Masażu Klasycznego (100 pytań)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Techniki Masażu Klasycznego: Wielki Quiz</h1>
+        <div class="stats">
+            <p>Pytanie: <span id="currentQuestionNumber">0</span> / <span id="totalQuestionsCount">100</span></p>
+            <p>Punkty: <span id="score">0</span></p>
+            <p>Czas: <span id="time">00:00</span></p>
+        </div>
+        
+        <button id="end-quiz-btn" style="display: none;">Zakończ Quiz</button>
+        
+        <div id="quiz-area" style="display: none;">
+            <div id="question-text"></div>
+            <div id="answers-container"></div>
+            <div id="feedback" class="feedback"></div>
+        </div>
+
+        <button id="next-btn" style="display: none;">Następne Pytanie</button>
+        <button id="start-btn">Rozpocznij Quiz (100 Pytań)</button>
+        
+        <div id="results" style="display: none;">
+            <h2>Wyniki Quizu</h2>
+            <p>Ukończono w <span id="finalTime"></span>.</p>
+            <p>Twój wynik: <span id="finalScore"></span> / <span id="finalTotal"></span></p>
+            <button onclick="location.reload()">Spróbuj Ponownie</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
